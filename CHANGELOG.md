@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.1.8](https://github.com/unabandoned/labeled-stream-splicer/compare/labeled-stream-splicer-v2.1.7...labeled-stream-splicer-v2.1.8) (2026-12-25)
+
+
+### Dependencies & maintenance
+
+* ship only runtime files ([#52](https://github.com/unabandoned/labeled-stream-splicer/issues/52)) ([f966831](https://github.com/unabandoned/labeled-stream-splicer/commit/f966831b1f5f2291ccf8244172b0337fbeabcc00))
+
 ## [2.1.7](https://github.com/unabandoned/labeled-stream-splicer/compare/labeled-stream-splicer-v2.1.6...labeled-stream-splicer-v2.1.7) (2026-10-09)
 
 
