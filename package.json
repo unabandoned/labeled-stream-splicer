@@ -2,7 +2,6 @@
   "name": "@unabandoned/labeled-stream-splicer",
   "version": "2.1.7",
   "files": [
-    "CHANGELOG.md",
     "index.js"
   ],
   "description": "stream splicer with labels",
