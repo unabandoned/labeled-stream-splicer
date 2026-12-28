@@ -13,7 +13,7 @@
     "@commitlint/cli": "21.3.0",
     "@commitlint/config-conventional": "21.3.0",
     "browser-pack": "npm:@unabandoned/browser-pack@6.1.8",
-    "module-deps": "npm:@unabandoned/module-deps@6.2.14"
+    "module-deps": "npm:@unabandoned/module-deps@6.2.15"
   },
   "scripts": {
     "prepare": "git config core.hooksPath .githooks || true",
